@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">Carrom Aim</string>
+    <string name="tab_board">Board</string>
+    <string name="tab_shots">Shots</string>
+    <string name="tab_tips">Tips</string>
+
+    <string name="mode_practice">Practice</string>
+    <string name="mode_match">Match</string>
+    <string name="mode_drill">Drill</string>
+
+    <string name="label_white">White</string>
+    <string name="label_black">Black</string>
+    <string name="label_queen">Queen</string>
+    <string name="label_shots">Shots</string>
+    <string name="label_streak">Streak</string>
+    <string name="label_cleared">Cleared</string>
+
+    <string name="guide_off">Off</string>
+    <string name="guide_1x">1x</string>
+    <string name="guide_2x">2x</string>
+    <string name="guide_3x">3x</string>
+
+    <string name="action_reset">Reset</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_next_drill">Next Drill</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_load_shot">Practice Shot</string>
+    <string name="action_exit_drill">Exit Drill</string>
+    <string name="action_shoot_hint">Drag back from striker to aim &amp; fire</string>
+    <string name="action_point_hint">Drag anywhere on board to aim &amp; fire</string>
+
+    <string name="baseline_slider_desc">Striker position along baseline</string>
+    <string name="board_content_desc">Interactive carrom practice board</string>
+    <string name="hero_banner_desc">Overhead view of a wooden carrom board setup</string>
+
+    <string name="status_foul_striker">Foul: Striker pocketed</string>
+    <string name="status_queen_pocketed">Queen pocketed — pot a cover coin!</string>
+    <string name="status_queen_covered">Queen covered! +3 bonus</string>
+    <string name="status_queen_returned">Queen returned to center</string>
+    <string name="status_pocket_lock">POCKET LOCK</string>
+    <string name="status_drill_cleared">Drill cleared!</string>
+    <string name="status_board_cleared">Rack cleared!</string>
+
+    <string name="shots_title">Trick Shot Lab</string>
+    <string name="shots_subtitle">Master bank rebounds, cuts, and Queen covers with live laser previews.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_bank">Bank</string>
+    <string name="filter_cut">Cut</string>
+    <string name="filter_queen">Queen</string>
+    <string name="filter_pro">Pro</string>
+
+    <string name="tips_title">Aim Guide &amp; Tips</string>
+    <string name="settings_section_title">Simulator Controls</string>
+    <string name="setting_guide_depth">Trajectory bounces</string>
+    <string name="setting_deflection">Striker deflection line</string>
+    <string name="setting_ghost_ball">Ghost-ball impact ring</string>
+    <string name="setting_pocket_lock">Pocket lock glow</string>
+    <string name="setting_board_speed">Powder surface speed</string>
+    <string name="setting_drag_style">Aiming gesture</string>
+    <string name="setting_haptics">Haptic clicks</string>
+    <string name="setting_sound">Wooden click audio</string>
+    <string name="techniques_section_title">Pro Carrom Geometry</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_club">Club</string>
+    <string name="speed_fast">Fast</string>
+    <string name="drag_pull">Pull Back</string>
+    <string name="drag_point">Point</string>
+    <string name="note_practice_only">Built strictly as a standalone practice simulator with local aim guides.</string>
+</resources>

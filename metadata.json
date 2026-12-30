@@ -1,0 +1,6 @@
+{
+  "name": "Carrom Aim",
+  "description": "Playable carrom practice simulator with a multi-bounce trajectory guide, ghost-ball indicator, trick-shot drills, and pro technique tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
